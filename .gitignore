@@ -1,0 +1,10 @@
+# Saved transcripts output directory
+transcripts/
+
+# Virtual environment & Python artifacts
+.venv/
+__pycache__/
+*.py[cod]
+
+# OS files
+.DS_Store
